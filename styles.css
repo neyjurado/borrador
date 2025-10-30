@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(224, 226, 233);
+    color: #333;
+    line-height: 1.6;
+}
+header {
+    background-color: #98bbdd;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1rem; 
+    list-style: none;
+    margin-top: 0.5rem;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+/*productos*/
+
+main{
+    padding: 2rem;
+}
+
+.grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+.card{
+    background: white;
+    border-radius: 10px;
+    padding: 1rem;
+    width: 250px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+.card .price{
+    color: #1e90ff;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+.card button{
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    cursor: pointer;
+}
+
+.card button:hover{
+    background-color: #3742fa;
+}
+
+/* formularios*/
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1rem 0;
+}
+
+input, textarea{
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button[type="submit"]{
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/*footer*/
+footer{
+    background-color: #98bbdd;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/*responsive*/
+@media (max-width: 750px){    
+    .grid{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+nav ul {
+    flex-direction: column;
+}
